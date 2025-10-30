@@ -1,0 +1,74 @@
+.app-download {
+  padding: 60px 20px;
+  background-color: #f8f8f8;
+  text-align: center;
+}
+
+.app-download-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.app-download h2 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.app-download p {
+  font-size: 18px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.app-download-platforms {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.platform-button {
+  display: block;
+  transition: transform 0.2s;
+}
+
+.platform-button:hover {
+  transform: translateY(-2px);
+}
+
+.platform-button:focus-visible {
+  outline: 2px solid #333;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.store-badge {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 480px) {
+  .app-download {
+    padding: 40px 15px;
+  }
+
+  .app-download h2 {
+    font-size: 24px;
+  }
+
+  .app-download p {
+    font-size: 16px;
+  }
+
+  .store-badge {
+    height: 40px;
+  }
+
+  .app-download-platforms {
+    gap: 12px;
+  }
+}
